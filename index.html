@@ -27,9 +27,21 @@
     <img src="Saul Goodman.png" alt="Сол Гудман"
     br><br>
 <button id = "p">Нажми вот сюда</button>
+<br><br>
+<input type="number" id="AgeInput" placeholder="Сколько тебе лет">
+<button id="CheckAge">Проверить возраст</button>
 <script>
     document.getElementById("p").onclick = function() {alert("Его посадят в тюрьму в 13 серии 6 сезона");       
     }
+let CheckAge = document.getElementById("CheckAge");
+CheckAge.onclick = function(){
+    let userAge = document.getElementById("AgeInput").value;
+    if(userAge >= 18){
+        alert("Майк умрет в 7 серии 5 сезона");
+    } else {
+        alert("Джейн умрет в 13 серии 2 сезона");
+    }
+}
 </script>
 </body>
 </html>
